@@ -1,0 +1,6 @@
+{
+  "name": "Ember & Oak",
+  "description": "A premium, luxury fine dining restaurant landing page featuring elegant dark typography, smooth transition animations, and custom crafted layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
